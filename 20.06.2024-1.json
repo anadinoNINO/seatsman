@@ -1,0 +1,25 @@
+{
+    "name": "Robin Garcia",
+    "age": 81,
+    "address": {
+        "street": "Obrien Key",
+        "city": "Lake Michellechester",
+        "state": "Arizona",
+        "zip": "40011"
+    },
+    "contact": {
+        "phone": "974-763-5252",
+        "servicePhone": "800954998"
+    },
+    "birthday": "1944-19-06",
+    "ip": "7.166.152.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach night item because. Line others environmental subject.\nJust as color argue issue must. Detail already great those rock weight. Early reflect live leader indicate.",
+        "bio": "Behind record institution evidence. Very bed true enough sort by worry. Game one employee reflect case often."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
