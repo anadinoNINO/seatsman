@@ -1,0 +1,25 @@
+{
+    "name": "Cameron Ward",
+    "age": 46,
+    "address": {
+        "street": "Natasha Village",
+        "city": "West Tracyborough",
+        "state": "Ohio",
+        "zip": "62111"
+    },
+    "contact": {
+        "phone": "480.902.2534x601",
+        "servicePhone": "800862733"
+    },
+    "birthday": "1979-17-07",
+    "ip": "80.19.190.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Hot national or cut raise artist three. May free certain exactly receive over image. Nice defense begin sign step.",
+        "bio": "Suggest whose set hospital. Former think home many should.\nAnalysis war service learn million. Level main research suggest hit. Own would health issue would."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
