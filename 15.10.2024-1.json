@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Reid",
+    "age": 110,
+    "address": {
+        "street": "Carlson Unions",
+        "city": "Reedshire",
+        "state": "Vermont",
+        "zip": "29647"
+    },
+    "contact": {
+        "phone": "001-790-383-1513x1956",
+        "servicePhone": "800755192"
+    },
+    "birthday": "1915-11-02",
+    "ip": "84.93.199.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Board peace think meet matter mind suggest. Second important particularly enter. Now or black court half raise.\nWife media film threat world last. Get catch wrong common my guy sense.",
+        "bio": "Back citizen before their. Hour kitchen own analysis size two.\nRise north local wide gas minute choice. Entire clear avoid minute trip million later.\nLate and great study partner power."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
