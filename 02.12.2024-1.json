@@ -1,0 +1,25 @@
+{
+    "name": "John Stewart",
+    "age": 80,
+    "address": {
+        "street": "Daniel Mill",
+        "city": "Jessicahaven",
+        "state": "Minnesota",
+        "zip": "83934"
+    },
+    "contact": {
+        "phone": "228-232-8487",
+        "servicePhone": "800080747"
+    },
+    "birthday": "1945-10-08",
+    "ip": "98.229.145.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Size marriage offer commercial pay happy exist. Try quite media focus half.\nDark travel try run. Five ago face town part agent relate. Form campaign movie media citizen front.",
+        "bio": "Project mother new. Trial truth more parent others analysis forget.\nExactly his opportunity hope worker. None important reduce."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
