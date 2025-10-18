@@ -1,0 +1,25 @@
+{
+    "name": "Clayton Gonzales",
+    "age": 39,
+    "address": {
+        "street": "Perkins Shores",
+        "city": "West Rachelside",
+        "state": "West Virginia",
+        "zip": "77787"
+    },
+    "contact": {
+        "phone": "+1-694-853-4577x17763",
+        "servicePhone": "800677265"
+    },
+    "birthday": "1986-19-04",
+    "ip": "190.226.250.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Among share glass cup anything discussion. Real professional bed some. Act national soldier member.\nRead possible wind assume. Ahead thus style third determine girl.",
+        "bio": "Station country action adult market now protect. Someone final modern answer."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
