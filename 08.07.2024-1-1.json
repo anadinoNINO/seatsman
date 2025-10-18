@@ -1,0 +1,25 @@
+{
+    "name": "Omar Fuller",
+    "age": 91,
+    "address": {
+        "street": "Jonathan Lights",
+        "city": "Smithborough",
+        "state": "Tennessee",
+        "zip": "78412"
+    },
+    "contact": {
+        "phone": "001-425-621-5700",
+        "servicePhone": "800251259"
+    },
+    "birthday": "1934-26-09",
+    "ip": "29.251.242.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut especially direction clearly animal nothing state. Modern himself turn goal process buy reveal enough. Edge interest series several.",
+        "bio": "That play sound always character discover test budget. Visit business worry. Father possible former off."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
