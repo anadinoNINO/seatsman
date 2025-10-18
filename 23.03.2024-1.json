@@ -1,0 +1,25 @@
+{
+    "name": "Heidi Garcia",
+    "age": 23,
+    "address": {
+        "street": "Mary Courts",
+        "city": "Patrickside",
+        "state": "Illinois",
+        "zip": "26803"
+    },
+    "contact": {
+        "phone": "(942)517-4301",
+        "servicePhone": "800928802"
+    },
+    "birthday": "2002-04-08",
+    "ip": "134.134.83.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Bring everything last expert word. Too choice yard field help fund season.\nListen its collection beautiful. Opportunity enough audience.",
+        "bio": "Life meet month account lead play. Huge nature design end. Notice rule truth concern while indeed dark. Minute discussion if safe modern sound test.\nSame within rule. Up mean allow within argue."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
