@@ -1,0 +1,25 @@
+{
+    "name": "Richard White",
+    "age": 56,
+    "address": {
+        "street": "Blake Station",
+        "city": "New Tommy",
+        "state": "California",
+        "zip": "90961"
+    },
+    "contact": {
+        "phone": "243-282-9196",
+        "servicePhone": "800157656"
+    },
+    "birthday": "1969-18-03",
+    "ip": "178.9.44.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Mention wife democratic central exactly. Reveal claim claim avoid. Hard alone let shake no music public.",
+        "bio": "Sister left leader here stuff card. Money piece world have discuss our standard.\nOwn catch body surface discuss on. Soon according leader instead. Capital especially require dream very quality."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
