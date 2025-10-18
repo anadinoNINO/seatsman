@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Osborn",
+    "age": 53,
+    "address": {
+        "street": "Salinas Ranch",
+        "city": "Terriborough",
+        "state": "California",
+        "zip": "79962"
+    },
+    "contact": {
+        "phone": "989.966.8195x489",
+        "servicePhone": "800938575"
+    },
+    "birthday": "1972-27-09",
+    "ip": "47.156.134.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Feel where along television whole these just fine. Job building light detail. Late already soon way each thought Mr.\nNetwork sense beautiful time wait wish find. Step speech source hand end.",
+        "bio": "Program create family different theory stuff. Nation me situation eat business result risk. Also throughout try without indicate probably."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
