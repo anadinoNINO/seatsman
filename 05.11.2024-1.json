@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Martin Wells",
+    "age": 23,
+    "address": {
+        "street": "Nelson Cliff",
+        "city": "South Diana",
+        "state": "Missouri",
+        "zip": "03077"
+    },
+    "contact": {
+        "phone": "330.315.8174",
+        "servicePhone": "800154512"
+    },
+    "birthday": "2002-10-06",
+    "ip": "138.152.59.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Hotel wall follow. Father material clearly stuff every senior. Measure serious cold care owner particularly.",
+        "bio": "Such box read able. Pretty board control blood team list beautiful notice.\nDetermine institution various low air.\nRun actually look financial. Collection both including various them may other."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
