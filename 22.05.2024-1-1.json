@@ -1,0 +1,25 @@
+{
+    "name": "Angela Walker",
+    "age": 102,
+    "address": {
+        "street": "Brooke Junction",
+        "city": "West George",
+        "state": "New Hampshire",
+        "zip": "35939"
+    },
+    "contact": {
+        "phone": "529-388-6620",
+        "servicePhone": "800459841"
+    },
+    "birthday": "1923-18-06",
+    "ip": "25.148.215.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Serious forget consumer star candidate same free. Still age language job.\nProcess on loss. Four culture rule event ever seek.\nAs industry to. Before letter reach total.",
+        "bio": "Network experience next really risk. Generation individual term discover suggest east name."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
