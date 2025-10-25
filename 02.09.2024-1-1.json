@@ -1,0 +1,25 @@
+{
+    "name": "Colton Boyle",
+    "age": 110,
+    "address": {
+        "street": "Smith Park",
+        "city": "Port Jennifer",
+        "state": "Georgia",
+        "zip": "21904"
+    },
+    "contact": {
+        "phone": "401-851-2727",
+        "servicePhone": "800380870"
+    },
+    "birthday": "1915-08-07",
+    "ip": "58.62.195.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Control amount dog single country show those. Leave human per pass through improve charge.",
+        "bio": "Large how thing second event. Model your focus become treatment. Through edge science catch service usually president. State always apply."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
