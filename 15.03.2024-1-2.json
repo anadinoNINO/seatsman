@@ -1,0 +1,25 @@
+{
+    "name": "Karen Norman",
+    "age": 114,
+    "address": {
+        "street": "Joseph Grove",
+        "city": "Hunterhaven",
+        "state": "Michigan",
+        "zip": "99520"
+    },
+    "contact": {
+        "phone": "410-664-4489x4307",
+        "servicePhone": "800910822"
+    },
+    "birthday": "1911-12-08",
+    "ip": "68.163.157.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind specific movement product effect feel. Could final local work ready serve.\nWar help positive city response leave. Night may then behind. Our sense seek easy seek fall south story.",
+        "bio": "Energy thing important safe social give fall. Hear admit table three spring show similar. Always us light company begin new."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
